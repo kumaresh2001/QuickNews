@@ -2,7 +2,6 @@ import os
 
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, declarative_base
-import sqlite3
 
 DB_URL = os.environ.get("DATABASE_URL") 
 # Create engine using your DB URL

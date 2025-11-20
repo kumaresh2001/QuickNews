@@ -1,12 +1,8 @@
-from sqlalchemy import func
 from SyncAPI.newsSync import SyncNewsArticlesFromAPIs
 import os
 import requests
-from readability import Document
-from bs4 import BeautifulSoup
 from db import get_session
 from models import NewsArticle
-from embeddings import embed_text
 import traceback
 from threading import Thread
 from datetime import datetime

@@ -1,14 +1,12 @@
 # blog_processor.py
 import requests
 from bs4 import BeautifulSoup
-from sqlalchemy.orm import sessionmaker, scoped_session
 from sqlalchemy import select
 from db import engine, get_session
 from models import NewsArticle
 from embeddings import embed_text   # your embedding function
 import numpy as np
 import traceback
-from faiss_index import create_index
 
 
 def extract_article_text(url):

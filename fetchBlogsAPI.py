@@ -1,4 +1,4 @@
-from db import Base, engine, get_session
+from db import get_session
 from models import NewsArticle
 from datetime import datetime
 from flask import request, jsonify

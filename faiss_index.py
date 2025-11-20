@@ -1,7 +1,6 @@
 # faiss_index.py
 import faiss
 import numpy as np
-import sqlite3
 import os
 from db import get_session
 from models import NewsArticle
